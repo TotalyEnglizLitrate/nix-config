@@ -23,6 +23,14 @@
     "narHash": "sha256-YZhRJqsSuwA/Xh5RSELzVh1j7q9d+gwCc4iQs6cd4J0=",
     "lastModified": 1795417174
   },
+  "build-system-pkgs": {
+    "type": "github",
+    "owner": "pyproject-nix",
+    "repo": "build-system-pkgs",
+    "rev": "bdbc5f8dd2ad6136bb2ccecb14f6ec343965b194",
+    "narHash": "sha256-zBKFTg7tEGApNt+CEKI5+WNNomD5MZqYNBr+r6/Bmdg=",
+    "lastModified": 1794012432
+  },
   "claude-code": {
     "type": "github",
     "owner": "sadjow",
@@ -30,6 +38,22 @@
     "rev": "19faa670a1e75f6fb055ae401b5d3d792371e077",
     "narHash": "sha256-wOpnOftqLD2aIG0bv39tbKwayZfW7iQ2gWsykIOToGg=",
     "lastModified": 1795572098
+  },
+  "default": {
+    "type": "github",
+    "owner": "nix-systems",
+    "repo": "default",
+    "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
+    "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
+    "lastModified": 1791244623
+  },
+  "flake-parts": {
+    "type": "github",
+    "owner": "hercules-ci",
+    "repo": "flake-parts",
+    "rev": "ea2630b7470978622c7689a1ff75d2b389175399",
+    "narHash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=",
+    "lastModified": 1793576659
   },
   "gaze": {
     "type": "github",
@@ -134,5 +158,13 @@
     "rev": "926063673683f3ed4810ae3edac4d69df7adf42a",
     "narHash": "sha256-bzTDA4xxj8+KNo/qWDgDGOKqfWWlH5GCkVw+e70HWu0=",
     "lastModified": 1795479262
+  },
+  "uv2nix": {
+    "type": "github",
+    "owner": "pyproject-nix",
+    "repo": "uv2nix",
+    "rev": "c361746c7d630d98b972378290547c8d35542a7a",
+    "narHash": "sha256-3CE1CEwprYlHRlRVkXDkhqec0jjF9Cti7tdk8vVDsCM=",
+    "lastModified": 1793272761
   }
 }

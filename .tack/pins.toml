@@ -13,6 +13,10 @@ gh = "github:{path}"
 [all_follow]
 nixpkgs = "nixpkgs"
 home-manager = "home-manager"
+pyproject-build-systems = "build-system-pkgs"
+systems                 = "default"
+flake-parts             = "flake-parts"
+uv2nix                  = "uv2nix"
 
 # inputs.<name> fields
 #   url             required, shorturl ok, ?rev=<sha> pins an exact commit
@@ -78,6 +82,18 @@ url = "git+https://codeberg.org/wvhulle/bootvine"
 
 [inputs.agenix]
 url = "gh:ryantm/agenix"
+
+[inputs.flake-parts]
+url = "gh:hercules-ci/flake-parts"
+
+[inputs.build-system-pkgs]
+url = "gh:pyproject-nix/build-system-pkgs"
+
+[inputs.default]
+url = "gh:nix-systems/default"
+
+[inputs.uv2nix]
+url = "gh:pyproject-nix/uv2nix"
 
 [tack]
 recomposable = true
