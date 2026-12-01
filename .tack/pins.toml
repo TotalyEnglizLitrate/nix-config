@@ -41,9 +41,6 @@ url = "gh:nix-community/home-manager"
 [inputs.stylix]
 url = "gh:nix-community/stylix"
 
-[inputs.helium-browser]
-url = "gh:schembriaiden/helium-browser-nix-flake"
-
 [inputs.niri-nix]
 url = "git+https://codeberg.org/BANanaD3V/niri-nix"
 
@@ -97,6 +94,9 @@ url = "gh:pyproject-nix/uv2nix"
 
 [inputs.zapfast]
 url = "gh:crmne/zapfast"
+
+[inputs.zen-browser]
+url = "gh:0xc000022070/zen-browser-flake"
 
 [tack]
 recomposable = true

@@ -106,7 +106,7 @@ in {
           "application/x-gnome-saved-search" = ["org.gnome.Nautilus.desktop"];
           "application/pdf" = lib.mkBefore ["okularApplication_pdf.desktop"];
         }
-        // mkAssociations "helium.desktop" browserTypes
+        // mkAssociations "zen-beta.desktop" browserTypes
         // mkAssociations "org.gnome.Loupe.desktop" imageTypes
         // mkAssociations "vlc.desktop" mediaTypes;
     };

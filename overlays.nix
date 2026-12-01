@@ -9,7 +9,7 @@ in {
   };
   spotify = final: _prev: {spotify = final.callPackage ./pkgs/spotify {};};
   nvim = final: _prev: {inherit (inputs.nvim.packages.${getSystem final}) nvim;};
-  helium = final: _prev: {helium = inputs.helium-browser.packages.${getSystem final}.default;};
+  zen-browser = final: _prev: {zen-browser = inputs.zen-browser.packages.${getSystem final}.default;};
   nixcu = final: _prev: {nixcu = inputs.nixcu.packages.${getSystem final}.default;};
   ncr = final: _prev: {ncr = inputs.ncr.packages.${getSystem final}.default;};
   anywayd = final: _prev: {anywayd = inputs.anywayd.packages.${getSystem final}.default;};

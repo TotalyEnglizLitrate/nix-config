@@ -75,11 +75,6 @@ in {
 
       window-rule = let
         match = props: {_props = props;};
-
-        bitwarden = match {
-          app-id = "chrome-nngceckbapebfimnlniiiahkandclblb.*";
-          title = "_crx_nngceckbapebfimnlniiiahkandclblb";
-        };
       in [
         {
           match = map (app-id: (match {inherit app-id;})) [
@@ -120,10 +115,7 @@ in {
         }
 
         {
-          match = [
-            bitwarden
-            (match {app-id = "org\.kde\.kdeconnect\..*";})
-          ];
+          match = [(match {app-id = "org\.kde\.kdeconnect\..*";})];
 
           open-floating = true;
           default-column-width.proportion = 0.3;
@@ -131,10 +123,7 @@ in {
         }
 
         {
-          match = [
-            bitwarden
-            (match {app-id = "org\.gnome\.seahorse\.Application";})
-          ];
+          match = [(match {app-id = "org\.gnome\.seahorse\.Application";})];
           block-out-from = "screen-capture";
         }
 
@@ -163,7 +152,7 @@ in {
 
         {
           match = map (appid: (match {app-id = "^${appid}$";})) [
-            "helium"
+            "zen-beta"
             "zapfast"
             "com\.obsproject\.Studio"
             "org\.remmina\.Remmina"

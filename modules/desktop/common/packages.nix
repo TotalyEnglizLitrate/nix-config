@@ -3,7 +3,7 @@
   outputs,
   ...
 }: {
-  nixpkgs.overlays = with outputs.overlays; [helium seekey];
+  nixpkgs.overlays = with outputs.overlays; [zen-browser seekey];
   home.packages = with pkgs; [
     ani-cli
     arrpc
@@ -31,14 +31,14 @@
     wlr-randr
     xournalpp
 
-    helium
+    zen-browser
     chromium
     firefox-devedition
     signal-desktop
   ];
 
   commands = {
-    browser.package = pkgs.helium;
+    browser.package = pkgs.zen-browser;
     fileManager.package = pkgs.nautilus;
   };
 }

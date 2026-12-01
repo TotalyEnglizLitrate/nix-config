@@ -71,14 +71,6 @@
     "narHash": "sha256-0mlYwyAv7lUDD6HBgPMqBXjMcIfIZBsLryNnkspeIGs=",
     "lastModified": 1795549782
   },
-  "helium-browser": {
-    "type": "github",
-    "owner": "schembriaiden",
-    "repo": "helium-browser-nix-flake",
-    "rev": "4a6622bb3b0491847a99253646afa88a138bf4cb",
-    "narHash": "sha256-LoWbp7VNJrmUAa+vv0mvS+O/fiw+b4O/fT8WTZrJHpI=",
-    "lastModified": 1795555469
-  },
   "home-manager": {
     "type": "github",
     "owner": "nix-community",
@@ -174,5 +166,13 @@
     "rev": "573b4f6a2a7860d7e9867c64844d771c9b2bafe0",
     "narHash": "sha256-baL50n+CvLKT0xdpLy6iuq/H36OkxoIX8EwZ2IltZAg=",
     "lastModified": 1796091439
+  },
+  "zen-browser": {
+    "type": "github",
+    "owner": "0xc000022070",
+    "repo": "zen-browser-flake",
+    "rev": "837e3a1bc8229981aa912bfaf1b90c797687150d",
+    "narHash": "sha256-bj2yR4dSCiiGGlzFOlJTc7O9/B8hqq6yQOeE3soRXfg=",
+    "lastModified": 1796106588
   }
 }
