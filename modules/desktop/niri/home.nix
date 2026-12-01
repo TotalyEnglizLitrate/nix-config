@@ -164,6 +164,7 @@ in {
         {
           match = map (appid: (match {app-id = "^${appid}$";})) [
             "helium"
+            "zapfast"
             "com\.obsproject\.Studio"
             "org\.remmina\.Remmina"
             "firefox-devedition"

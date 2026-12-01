@@ -1,5 +1,6 @@
 {
   pkgs,
+  inputs,
   outputs,
   ...
 }: {
@@ -35,6 +36,8 @@
     chromium
     firefox-devedition
     signal-desktop
+  ] ++ [
+    inputs.zapfast.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   commands = {

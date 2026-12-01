@@ -166,5 +166,13 @@
     "rev": "c361746c7d630d98b972378290547c8d35542a7a",
     "narHash": "sha256-3CE1CEwprYlHRlRVkXDkhqec0jjF9Cti7tdk8vVDsCM=",
     "lastModified": 1793272761
+  },
+  "zapfast": {
+    "type": "github",
+    "owner": "crmne",
+    "repo": "zapfast",
+    "rev": "573b4f6a2a7860d7e9867c64844d771c9b2bafe0",
+    "narHash": "sha256-baL50n+CvLKT0xdpLy6iuq/H36OkxoIX8EwZ2IltZAg=",
+    "lastModified": 1796091439
   }
 }

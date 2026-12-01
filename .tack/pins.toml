@@ -95,5 +95,8 @@ url = "gh:nix-systems/default"
 [inputs.uv2nix]
 url = "gh:pyproject-nix/uv2nix"
 
+[inputs.zapfast]
+url = "gh:crmne/zapfast"
+
 [tack]
 recomposable = true
