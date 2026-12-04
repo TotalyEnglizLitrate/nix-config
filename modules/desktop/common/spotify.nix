@@ -18,7 +18,7 @@ in {
       keyboardShortcut
       shuffle
       adblock
-      beautifulLyrics
+      spicyLyrics
     ];
     spotifyPackage = pkgs.spotify;
     wayland = true;
