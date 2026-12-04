@@ -14,8 +14,8 @@
       window = c.base01;
       panel = c.base00;
       surface = c.base02;
-      surface_hover = c.base03;
-      surface_active = c.base04;
+      surface_hover = c.base01;
+      surface_active = c.base02;
       outline = c.base03;
       text = c.base05;
       secondary = c.base04;
