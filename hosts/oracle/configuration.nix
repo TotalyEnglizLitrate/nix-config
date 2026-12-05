@@ -23,6 +23,10 @@
   # flip to true and push to open it, back to false once everyone has joined
   custom.jellyfin.signup.enable = true;
 
+  # CTFd first-run setup at https://ctf.engliz.dev/setup. whoever submits it becomes
+  # admin: finish it right after deploying, then remove this and push again
+  custom.ctf.setup.enable = true;
+
   # Oracle Ampere A1 (4 OCPU / 24 GB)
   nixpkgs.hostPlatform = lib.mkDefault "aarch64-linux";
 
