@@ -16,11 +16,17 @@
 # A local path copies the whole directory, ignored files such as .env included, into
 # the world-readable nix store; point it only at a clean export.
 #
-# First deploy: CTFd gives admin to whoever completes /setup, so it is blocked until
+# First deploy: CTFd gives admin to whoever completes /setup, so the public site never
+# serves it. To run it,
 #
 #   custom.ctf.setup.enable = true;   # hosts/<host>/configuration.nix, then push
 #
-# Finish the form at once (choose teams mode), then flip it back.
+# which takes the public site down (503) and lets the stack's own nginx answer to
+# localhost, so only someone who can forward the port gets in:
+#
+#   ssh -L 18081:127.0.0.1:18081 <host>     then open http://localhost:18081/setup
+#
+# Finish the form (choose teams mode), then flip it back.
 #
 # Container challenges live anywhere; each is a directory with a Dockerfile built
 # FROM localhost/ctf-nsjail-base:
@@ -127,6 +133,9 @@
     ]
     ++ lib.optional (cfg.challenges != {}) "-f ${home}/challenges.json");
 
+  # in setup mode the stack also answers to the names a forwarded port is reached by
+  stackHosts = [siteHost] ++ lib.optionals cfg.setup.enable ["localhost" "127.0.0.1"];
+
   start = pkgs.writeShellScript "editactf-start" ''
     set -eu
     podman build --build-arg WEBSOCAT_ARCH=${pkgs.stdenv.hostPlatform.uname.processor} \
@@ -163,7 +172,7 @@ in {
       default = null;
       description = "DB_PASSWORD and SECRET_KEY; defaults to the ctf-env age secret";
     };
-    setup.enable = lib.mkEnableOption "access to CTFd's first-run /setup page";
+    setup.enable = lib.mkEnableOption "first-run setup mode: the public site is closed and CTFd is reachable only through a forwarded port";
   };
 
   config = {
@@ -218,7 +227,7 @@ in {
         HOME = home;
         XDG_RUNTIME_DIR = "/run/user/${toString uid}";
         DBUS_SESSION_BUS_ADDRESS = "unix:path=/run/user/${toString uid}/bus";
-        SITE_HOST = siteHost;
+        SITE_HOST = lib.concatStringsSep " " stackHosts;
         HTTP_BIND = "127.0.0.1:${toString port}";
         SITE_DIR = "${package}/site";
         TRUSTED_PROXIES = "${trustedProxies}";
@@ -261,25 +270,29 @@ in {
         # challenge file uploads from the CTFd admin panel
         client_max_body_size 100m;
       '';
-      locations = {
-        "/" = {
-          proxyPass = "http://127.0.0.1:${toString port}";
-          extraConfig = ''
-            ${forwardAddress}
-            proxy_buffering off;
-          '';
+      locations =
+        if cfg.setup.enable
+        # nothing is proxied: whoever completes /setup becomes admin
+        then {"/".return = "503";}
+        else {
+          "/" = {
+            proxyPass = "http://127.0.0.1:${toString port}";
+            extraConfig = ''
+              ${forwardAddress}
+              proxy_buffering off;
+            '';
+          };
+          # challenge websockets; the stack's nginx isolates them from the site
+          "^~ /pwn/" = {
+            proxyPass = "http://127.0.0.1:${toString port}";
+            proxyWebsockets = true;
+            extraConfig = ''
+              ${forwardAddress}
+              proxy_read_timeout 360s;
+            '';
+          };
+          "^~ /setup".return = "403";
         };
-        # challenge websockets; the stack's nginx isolates them from the site
-        "^~ /pwn/" = {
-          proxyPass = "http://127.0.0.1:${toString port}";
-          proxyWebsockets = true;
-          extraConfig = ''
-            ${forwardAddress}
-            proxy_read_timeout 360s;
-          '';
-        };
-        "^~ /setup" = lib.mkIf (!cfg.setup.enable) {return = "403";};
-      };
     };
   };
 }
