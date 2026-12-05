@@ -28,6 +28,8 @@ in {
   # JELLYFIN_API_KEY=<admin API key> and INVITE_CODE=<shared passphrase>; only read while
   # custom.jellyfin.signup.enable is true
   "jellyfin-signup-env.age".publicKeys = recipients;
+  # DB_PASSWORD=<random> and SECRET_KEY=<random> for modules/ctf
+  "ctf-env.age".publicKeys = recipients;
   # rclone `[r2]` config section (S3 keys + endpoint) for the jellyfin bucket
   "r2-jellyfin-rclone.age".publicKeys = recipients;
 }

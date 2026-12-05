@@ -8,6 +8,7 @@
     ../../modules/vaultwarden/host.nix
     ../../modules/jellyfin/host.nix
     ../../modules/jellyfin/r2.nix
+    ../../modules/ctf/host.nix
   ];
 
   # media lives in R2 (read-only) with a local cache and a local layer for subtitles;
