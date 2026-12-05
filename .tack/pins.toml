@@ -98,5 +98,9 @@ url = "gh:crmne/zapfast"
 [inputs.zen-browser]
 url = "gh:0xc000022070/zen-browser-flake"
 
+[inputs.editactf]
+url = "gh:snuc-coding/EditaCTF_CLI?ref=ctfd-port"
+type = "fetch"
+
 [tack]
 recomposable = true

@@ -1,4 +1,7 @@
 {
+  "$declared": {
+    "editactf": "github:snuc-coding/EditaCTF_CLI?ref=ctfd-port"
+  },
   "agenix": {
     "type": "github",
     "owner": "ryantm",
@@ -46,6 +49,19 @@
     "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
     "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
     "lastModified": 1791244623
+  },
+  "editactf": {
+    "type": "github",
+    "owner": "snuc-coding",
+    "repo": "EditaCTF_CLI",
+    "rev": "07e7ac52761fbb96834942c3287215d0b8b9a68d",
+    "narHash": "sha256-tQsRnsbvg9o1gsyL5HUFzZmDZB5W98wJYLJiPrBXeeU=",
+    "lastModified": 1796473556,
+    "archive": {
+      "hash": "sha256-Bsbaghihf8vgdW3738Ve0O/EYEhvqQuDWziZgRU20mY=",
+      "outHash": "sha256-FpWVjxZ4DEhGURLWv4RRcBGyK9CS67KZjlTHcyx84YQ="
+    },
+    "public": true
   },
   "flake-parts": {
     "type": "github",
