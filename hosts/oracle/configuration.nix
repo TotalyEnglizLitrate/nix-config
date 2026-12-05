@@ -1,4 +1,8 @@
-{lib, ...}: {
+{
+  config,
+  lib,
+  ...
+}: {
   imports = [
     ./hardware-configuration.nix
     ./profile.nix
@@ -22,6 +26,10 @@
   # temporary public sign-up page at https://jellyfin.engliz.dev/signup.
   # flip to true and push to open it, back to false once everyone has joined
   custom.jellyfin.signup.enable = true;
+
+  # dummy CTF challenges for end-to-end testing; their flags are public, so remove
+  # them before a real event
+  custom.ctf.challenges = lib.genAttrs ["gatekeeper" "ret2win"] (slug: "${config.custom.ctf.src}/challenges/${slug}");
 
   # Oracle Ampere A1 (4 OCPU / 24 GB)
   nixpkgs.hostPlatform = lib.mkDefault "aarch64-linux";
