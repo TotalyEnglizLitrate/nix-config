@@ -12,6 +12,8 @@
 #   cloudflare-dns-token.age   shared with vaultwarden: bare API token (Zone:DNS:Edit)
 #   ctf-env.age                DB_PASSWORD=<openssl rand -hex 32>
 #                              SECRET_KEY=<openssl rand -hex 32>
+#                              and, once custom.ctf.mail is enabled, one password per relay:
+#                              RELAY_<NAME>_PASSWORD=<from the provider>   (see passwordEnv)
 {
   config,
   inputs,
