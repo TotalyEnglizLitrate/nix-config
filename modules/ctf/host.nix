@@ -34,6 +34,26 @@ in {
       email = config.cfg.user.email;
       cloudflareTokenFile = config.age.secrets.cloudflare-dns-token.path;
     };
+
+    # Outgoing mail through Resend (engliz.dev is a verified domain there). Add more
+    # relays to the list for failover: the first usable one is used.
+    mail = {
+      enable = true;
+      from = "ctf@engliz.dev";
+      relays = [
+        {
+          name = "resend";
+          host = "smtp.resend.com";
+          security = "ssl"; # port 465
+          username = "resend";
+          passwordEnv = "RELAY_RESEND_PASSWORD"; # in ctf-env.age
+          limits = {
+            perDay = 100;
+            perMonth = 3000;
+          };
+        }
+      ];
+    };
   };
 
   age.secrets = {
