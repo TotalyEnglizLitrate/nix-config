@@ -30,6 +30,8 @@
   # dummy CTF challenges for end-to-end testing; their flags are public, so remove
   # them before a real event
   custom.ctf.challenges = lib.genAttrs ["gatekeeper" "ret2win" "shell-game"] (slug: "${config.custom.ctf.src}/challenges/${slug}");
+  # challenges run as their own user, apart from CTFd and its secrets
+  custom.ctf.challengeUser.enable = true;
 
   # Oracle Ampere A1 (4 OCPU / 24 GB)
   nixpkgs.hostPlatform = lib.mkDefault "aarch64-linux";
