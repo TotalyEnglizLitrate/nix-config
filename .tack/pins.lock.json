@@ -54,12 +54,12 @@
     "type": "github",
     "owner": "snuc-coding",
     "repo": "EditaCTF_CLI",
-    "rev": "8fcef448b1fd294a17dd60fcabb0cb0f9e87a43d",
-    "narHash": "sha256-50s1osDbkhzElC+Fy544mROtMeBUEe9B0PAhpL2tnO0=",
-    "lastModified": 1796620204,
+    "rev": "a9f99bdaaa532019e2776fd692990a73cfcf5f83",
+    "narHash": "sha256-G99UjcuYTOnu5fy7M++aeeGiAujqtOelPaabiByuev0=",
+    "lastModified": 1796701536,
     "archive": {
-      "hash": "sha256-PlDdRF967hhR60+FBOS+MNuDfm7/YYT3H8vse+4XIT8=",
-      "outHash": "sha256-WL/Wv88knj90JOVHZY+0snwTVFZabg/23dsAvIxVyk8="
+      "hash": "sha256-Jy0aQm0ccTjtnkJ8RqZzb4YgfjfCf+gIde17CsPe3Ns=",
+      "outHash": "sha256-DIZRHRCvkvvN5fKkwkGUCQ8geFIDrfsqh4xEHZ1tMH8="
     },
     "public": true
   },
