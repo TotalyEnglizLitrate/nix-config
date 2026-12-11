@@ -5,7 +5,6 @@
 }: {
   nixpkgs.overlays = [
     outputs.overlays.nvim
-    outputs.overlays.claude-code
     outputs.overlays.nixcu
     outputs.overlays.ncr
   ];

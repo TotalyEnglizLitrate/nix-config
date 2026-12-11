@@ -2,9 +2,7 @@
   "$declared": {
     "agenix": "github:ryantm/agenix",
     "anywayd": "github:TotalyEnglizLitrate/anywayd",
-    "bootvine": "git+https://codeberg.org/wvhulle/bootvine",
     "build-system-pkgs": "github:pyproject-nix/build-system-pkgs",
-    "claude-code": "github:sadjow/claude-code-nix",
     "default": "github:nix-systems/default",
     "editactf": "github:snuc-coding/EditaCTF_CLI?ref=ctfd-port",
     "flake-parts": "github:hercules-ci/flake-parts",
@@ -17,12 +15,10 @@
     "nixos-cli": "github:TotalyEnglizLitrate/nixos-cli/skip-unsupported-known-hosts",
     "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz",
     "nixpkgs-stable": "https://channels.nixos.org/nixos-26.05/nixexprs.tar.xz",
-    "noctalia-greetd": "github:noctalia-dev/noctalia-greeter",
     "nvim": "path:./pkgs/nvim-nixcats",
     "spicetify-nix": "github:Gerg-L/spicetify-nix",
     "stylix": "github:nix-community/stylix",
     "uv2nix": "github:pyproject-nix/uv2nix",
-    "zapfast": "github:crmne/zapfast",
     "zen-browser": "github:0xc000022070/zen-browser-flake"
   },
   "agenix": {
@@ -42,14 +38,6 @@
     "narHash": "sha256-dFyBoBiQn7RoMqxlOMUmG98SmUUbepQeEfi6FUtsYc0=",
     "lastModified": 1795009305
   },
-  "bootvine": {
-    "type": "git",
-    "url": "https://codeberg.org/wvhulle/bootvine",
-    "ref": "HEAD",
-    "rev": "a727ccaf7593da42a130cadcbf28d64cea5532fc",
-    "narHash": "sha256-YHJzNqdfQRnTZbidXOGiB0iDDGbwkboX9iWweP37yhY=",
-    "lastModified": 1797008215
-  },
   "build-system-pkgs": {
     "type": "github",
     "owner": "pyproject-nix",
@@ -57,15 +45,6 @@
     "rev": "bdbc5f8dd2ad6136bb2ccecb14f6ec343965b194",
     "narHash": "sha256-zBKFTg7tEGApNt+CEKI5+WNNomD5MZqYNBr+r6/Bmdg=",
     "lastModified": 1794012432
-  },
-  "claude-code": {
-    "type": "github",
-    "owner": "sadjow",
-    "repo": "claude-code-nix",
-    "rev": "fafb8840b61ba65cd1baccd19e004b1265929652",
-    "narHash": "sha256-wMSCtD0ba76gH9vqcjwuYCy5CwHO7yvjFlWQgT1Hv50=",
-    "lastModified": 1796940506,
-    "public": true
   },
   "default": {
     "type": "github",
@@ -137,9 +116,9 @@
     "type": "git",
     "url": "https://codeberg.org/BANanaD3V/niri-nix",
     "ref": "HEAD",
-    "rev": "d04815784531bf1fe5e467ab78e75378a2efcd41",
-    "narHash": "sha256-CiWOgpitofT1DxYYwM52wi5ZVwfgdXwSNCJ2+jFtqrw=",
-    "lastModified": 1796230989
+    "rev": "2bf797ee5a2fa16b5699b9dc582350654d342b72",
+    "narHash": "sha256-tp8aArbo2blNkTbKw27/fWFO2gLtgRqJT+2lXyXAkxw=",
+    "lastModified": 1794096592
   },
   "nixcu": {
     "type": "github",
@@ -171,15 +150,6 @@
     "narHash": "sha256-T2pT/ISkJj2cLOrETIO63c8Jy2ybw+uZMlVkKvxji30=",
     "lastModified": 1796799557
   },
-  "noctalia-greetd": {
-    "type": "github",
-    "owner": "noctalia-dev",
-    "repo": "noctalia-greeter",
-    "rev": "ae4db8dbcc10662e5f63900b781e77905d3f5e61",
-    "narHash": "sha256-/ePxppkxm8wj6U42UBgwggWQjXVKSi901W8KixQKlQg=",
-    "lastModified": 1796858081,
-    "public": true
-  },
   "nvim": {
     "type": "path",
     "path": "../pkgs/nvim-nixcats"
@@ -209,15 +179,6 @@
     "rev": "c361746c7d630d98b972378290547c8d35542a7a",
     "narHash": "sha256-3CE1CEwprYlHRlRVkXDkhqec0jjF9Cti7tdk8vVDsCM=",
     "lastModified": 1793272761
-  },
-  "zapfast": {
-    "type": "github",
-    "owner": "crmne",
-    "repo": "zapfast",
-    "rev": "2f1f6d359fcc7e5aaef5c4a1e11683e9eadd8794",
-    "narHash": "sha256-MoFSw8PVfhxynSqfiG6x5+wZ3Lre3b9xnPbn0Vav3tw=",
-    "lastModified": 1797006243,
-    "public": true
   },
   "zen-browser": {
     "type": "github",
