@@ -2,7 +2,6 @@
   pkgs,
   lib,
   config,
-  inputs,
   ...
 }: let
   c = config.lib.stylix.colors.withHashtag;
@@ -41,7 +40,7 @@
     zoom = 1.5;
   };
 in {
-  home.packages = [inputs.zapfast.packages.${pkgs.stdenv.hostPlatform.system}.default];
+  home.packages = [pkgs.zapfast];
 
   xdg.configFile."zapfast/themes/${themeName}.json".text = builtins.toJSON theme;
 

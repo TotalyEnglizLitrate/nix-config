@@ -41,12 +41,6 @@ url = "gh:nix-community/home-manager"
 [inputs.stylix]
 url = "gh:nix-community/stylix"
 
-[inputs.niri-nix]
-url = "git+https://codeberg.org/BANanaD3V/niri-nix"
-
-[inputs.noctalia-greetd]
-url = "gh:noctalia-dev/noctalia-greeter"
-
 [inputs.nixos-cli]
 url = "gh:TotalyEnglizLitrate/nixos-cli/skip-unsupported-known-hosts"
 
@@ -59,9 +53,6 @@ url = "gh:nixos/nixos-hardware"
 [inputs.spicetify-nix]
 url = "gh:Gerg-L/spicetify-nix"
 
-[inputs.claude-code]
-url = "gh:sadjow/claude-code-nix"
-
 [inputs.gaze]
 url = "gh:GunduLabs/gaze"
 
@@ -73,9 +64,6 @@ url = "gh:greyxp1/ncr"
 
 [inputs.anywayd]
 url = "gh:TotalyEnglizLitrate/anywayd"
-
-[inputs.bootvine]
-url = "git+https://codeberg.org/wvhulle/bootvine"
 
 [inputs.agenix]
 url = "gh:ryantm/agenix"
@@ -92,15 +80,15 @@ url = "gh:nix-systems/default"
 [inputs.uv2nix]
 url = "gh:pyproject-nix/uv2nix"
 
-[inputs.zapfast]
-url = "gh:crmne/zapfast"
-
 [inputs.zen-browser]
 url = "gh:0xc000022070/zen-browser-flake"
 
 [inputs.editactf]
 url = "gh:snuc-coding/EditaCTF_CLI?ref=ctfd-port"
 type = "fetch"
+
+[inputs.niri-nix]
+url = "git+https://codeberg.org/BANanaD3V/niri-nix"
 
 [tack]
 recomposable = true

@@ -14,7 +14,6 @@
     ../urx/host.nix
     inputs.gaze.nixosModules.default
     inputs.anywayd.nixosModules.default
-    inputs.bootvine.nixosModules.default
   ];
 
   nixpkgs = {

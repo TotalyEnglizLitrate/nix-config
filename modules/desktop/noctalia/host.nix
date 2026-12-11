@@ -1,9 +1,7 @@
 {
-  inputs,
   config,
   ...
 }: {
-  imports = [inputs.noctalia-greetd.nixosModules.default];
   services.displayManager.noctalia-greeter = {
     enable = true;
     settings = {
