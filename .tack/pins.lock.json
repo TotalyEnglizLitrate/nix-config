@@ -3,6 +3,7 @@
     "agenix": "github:ryantm/agenix",
     "anywayd": "github:TotalyEnglizLitrate/anywayd",
     "build-system-pkgs": "github:pyproject-nix/build-system-pkgs",
+    "chennai-two": "github:TotalyEnglizLitrate/chennai_two",
     "default": "github:nix-systems/default",
     "editactf": "github:snuc-coding/EditaCTF_CLI?ref=ctfd-port",
     "flake-parts": "github:hercules-ci/flake-parts",
@@ -45,6 +46,19 @@
     "rev": "bdbc5f8dd2ad6136bb2ccecb14f6ec343965b194",
     "narHash": "sha256-zBKFTg7tEGApNt+CEKI5+WNNomD5MZqYNBr+r6/Bmdg=",
     "lastModified": 1794012432
+  },
+  "chennai-two": {
+    "type": "github",
+    "owner": "TotalyEnglizLitrate",
+    "repo": "chennai_two",
+    "rev": "72632f70845ebaa52cbaaf08a9d98d2fae1aa35b",
+    "narHash": "sha256-0/a2h9U2gghLm1BPlTkSn46h6HsLqmxhErqNUaUBguc=",
+    "lastModified": 1797226881,
+    "archive": {
+      "hash": "sha256-4I9YPbLYprBFfP32a6ln0/c042ihMAOyikMe6OLO5Ac=",
+      "outHash": "sha256-4Y+ZK/JzPmU+ELCLUY/RV1LzDfVAVfE8LEiD6OS/q3U="
+    },
+    "public": true
   },
   "default": {
     "type": "github",

@@ -87,6 +87,10 @@ url = "gh:0xc000022070/zen-browser-flake"
 url = "gh:snuc-coding/EditaCTF_CLI?ref=ctfd-port"
 type = "fetch"
 
+[inputs.chennai-two]
+url = "gh:TotalyEnglizLitrate/chennai_two"
+type = "fetch"
+
 [inputs.niri-nix]
 url = "git+https://codeberg.org/BANanaD3V/niri-nix"
 
