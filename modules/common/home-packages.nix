@@ -13,6 +13,7 @@
     brightnessctl
     claude-code
     claude-agent-acp
+    opencode
     ffmpeg
     openjdk21
     libqalculate
