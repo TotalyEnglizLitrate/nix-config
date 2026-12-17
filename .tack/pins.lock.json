@@ -51,12 +51,12 @@
     "type": "github",
     "owner": "TotalyEnglizLitrate",
     "repo": "chennai_two",
-    "rev": "72632f70845ebaa52cbaaf08a9d98d2fae1aa35b",
-    "narHash": "sha256-0/a2h9U2gghLm1BPlTkSn46h6HsLqmxhErqNUaUBguc=",
-    "lastModified": 1797226881,
+    "rev": "a8b6e394c4ecfd8b32d706bbfb65b4df91f9d6c8",
+    "narHash": "sha256-JoTuA/kBe0yHbArULAFwxtP/E1HvOzqgjS45KoLmVww=",
+    "lastModified": 1797499691,
     "archive": {
-      "hash": "sha256-4I9YPbLYprBFfP32a6ln0/c042ihMAOyikMe6OLO5Ac=",
-      "outHash": "sha256-4Y+ZK/JzPmU+ELCLUY/RV1LzDfVAVfE8LEiD6OS/q3U="
+      "hash": "sha256-xKob/xFrwaGIIKaCEOX5PMjaO57VSJzhDRpqMOmm2u8=",
+      "outHash": "sha256-WE6EOjTzwsTfVMfly2QmOBnCSGH2nHY+Q1tpSfQyvnc="
     },
     "public": true
   },
