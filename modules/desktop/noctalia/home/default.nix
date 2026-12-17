@@ -193,6 +193,7 @@ in {
         // (mkSysMonWidget sysmon) // (mkNetworkWidget network);
 
       lockscreen = {
+        allow_empty_password = true;
         transition = ["disc" "zoom"];
         transition_duration = 750;
       };
@@ -245,6 +246,7 @@ in {
           };
         };
       };
+      control_center.calendar.show_event_cards = false;
       dock.enabled = false;
       audio = {
         enable_overdrive = true;
