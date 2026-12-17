@@ -42,7 +42,7 @@ url = "gh:nix-community/home-manager"
 url = "gh:nix-community/stylix"
 
 [inputs.nixos-cli]
-url = "gh:TotalyEnglizLitrate/nixos-cli/skip-unsupported-known-hosts"
+url = "gh:nix-community/nixos-cli"
 
 [inputs.nvim]
 url = "path:./pkgs/nvim-nixcats"

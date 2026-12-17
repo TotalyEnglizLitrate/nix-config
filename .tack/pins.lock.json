@@ -13,7 +13,7 @@
     "ncr": "github:greyxp1/ncr",
     "niri-nix": "git+https://codeberg.org/BANanaD3V/niri-nix",
     "nixcu": "github:TotalyEnglizLitrate/nixcu",
-    "nixos-cli": "github:TotalyEnglizLitrate/nixos-cli/skip-unsupported-known-hosts",
+    "nixos-cli": "github:nix-community/nixos-cli",
     "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz",
     "nixpkgs-stable": "https://channels.nixos.org/nixos-26.05/nixexprs.tar.xz",
     "nvim": "path:./pkgs/nvim-nixcats",
@@ -144,11 +144,12 @@
   },
   "nixos-cli": {
     "type": "github",
-    "owner": "TotalyEnglizLitrate",
+    "owner": "nix-community",
     "repo": "nixos-cli",
-    "rev": "c62ab9b18ea8f2972236b0cb40f6355c58380248",
-    "narHash": "sha256-cNnkPgSNTGBwlVhlF0KOpXYVecPmujsdTy8OIzOIf/M=",
-    "lastModified": 1795421209
+    "rev": "c415483bcc6ce925db8a8303c66903c925e91461",
+    "narHash": "sha256-SAXALStsoa4ALPfTxHDaxTOc7q+1W2VO+UYaF7MRDms=",
+    "lastModified": 1797232296,
+    "public": true
   },
   "nixpkgs": {
     "type": "tarball",
