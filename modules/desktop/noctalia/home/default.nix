@@ -113,7 +113,6 @@ in {
         "blackbartblues/keymap"
         "noctalia/kaomoji"
         "icefish/phone-connect"
-        "cleboost/hotspot"
       ];
 
       osd.position = "top_right";
@@ -158,7 +157,6 @@ in {
                 [
                   "tray"
                   "icefish/phone-connect:bar"
-                  "cleboost/hotspot:toggle"
                   "network"
                 ]
                 ++ lib.optional config.cfg.host.bluetooth "bluetooth";
